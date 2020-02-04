@@ -1,1 +1,2 @@
 Welcome to the CypherMediaGIT-DayZCommunityOfflineMode-Chiemsee-Edition wiki!
+* [Toggle Loot and Infected Spawn](https://github.com/CypherMediaGIT/CypherMediaGIT-DayZCommunityOfflineMode-Chiemsee-Edition/wiki/Toggle-Loot-and-Infected-Spawn)
